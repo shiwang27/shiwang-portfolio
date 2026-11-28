@@ -205,42 +205,33 @@
           </div>
         </article>
         <article class="project project-butter reveal">
-          <div class="project-art inventory-art">
-            <div class="api-window">
-              <div class="api-top">
-                <span></span><span></span><span></span><b>inventory / api</b>
-              </div>
-              <div class="api-line">
-                <span class="method">GET</span><code>/products</code
-                ><span class="response">200 OK</span>
-              </div>
-              <pre><span>{</span>
-  <i>"id"</i>: <b>1</b>,
-  <i>"name"</i>: <b>"A better system"</b>,
-  <i>"price"</i>: <b>299.00</b>
-<span>}</span></pre>
-              <div class="api-footer">CONTROLLER → SERVICE → REPOSITORY</div>
-            </div>
-            <span class="art-caption">ILLUSTRATIVE API RESPONSE</span>
+          <div class="project-art supportops-art">
+            <img
+              class="supportops-visual"
+              src="assets/supportops-ai.png"
+              alt="SupportOps AI dashboard showing an AI support workflow with document retrieval and ticket routing"
+              loading="lazy"
+            />
+            <span class="art-caption">RAG SUPPORT WORKFLOW / SUPPORTOPS AI</span>
           </div>
           <div class="project-info">
-            <span class="eyebrow">03 — BACKEND & API ENGINEERING</span>
-            <h3>Inventory API<span>↗</span></h3>
+            <span class="eyebrow">03 — PYTHON AI SUPPORT PLATFORM</span>
+            <h3>SupportOps AI<span>↗</span></h3>
             <p>
-              A focused product inventory API. Clean layers, persistent data, and the essential
-              operations a maintainable backend needs.
+              A grounded support assistant that combines Python APIs, document retrieval, and
+              agentic routing to turn support questions into useful, traceable answers.
             </p>
             <div class="tags">
-              <span>Java 21</span><span>Spring Data JPA</span><span>H2</span><span>Maven</span>
+              <span>Python</span><span>FastAPI</span><span>RAG</span><span>Docker</span>
             </div>
             <ul>
-              <li>5 REST endpoints covering the complete product CRUD lifecycle</li>
-              <li>Separate controller, service and repository layers</li>
-              <li>JPA persistence with concise Lombok models</li>
+              <li>FastAPI service with ticket, document, assistant, and evaluation endpoints</li>
+              <li>TF-IDF retrieval pipeline that returns grounded answers with source filenames</li>
+              <li>Agentic request routing, prompt-injection checks, and repeatable evaluation</li>
             </ul>
             <a
               class="text-link"
-              href="https://github.com/shiwang27/First-spring-project"
+              href="https://github.com/shiwang27/supportops-ai"
               target="_blank"
               rel="noopener"
               >Explore the code <span>↗</span></a
