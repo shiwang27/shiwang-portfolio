@@ -1345,3 +1345,49 @@ footer > div {
 .supportops-art .art-caption {
   color: #e9f7ff;
 }
+
+.supportops-gallery {
+  background: #f7efce;
+  padding: 16px;
+  display: block;
+}
+.supportops-screenshot {
+  display: block;
+  overflow: hidden;
+}
+.supportops-poster-frame {
+  height: 430px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(32, 52, 67, 0.16);
+  background: #f7f0df;
+}
+.supportops-poster-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 5s cubic-bezier(.2,.7,.2,1);
+  will-change: transform;
+}
+.supportops-poster-frame:hover img,
+.supportops-screenshot:focus-visible .supportops-poster-frame img {
+  transform: translateY(calc(-100% + 430px));
+}
+@media (prefers-reduced-motion: reduce) {
+  .supportops-poster-frame img {
+    transition: none;
+  }
+  .supportops-poster-frame:hover img,
+  .supportops-screenshot:focus-visible .supportops-poster-frame img {
+    transform: none;
+  }
+}
+@media (max-width: 760px) {
+  .supportops-poster-frame {
+    height: 360px;
+  }
+  .supportops-poster-frame:hover img,
+  .supportops-screenshot:focus-visible .supportops-poster-frame img {
+    transform: translateY(calc(-100% + 360px));
+  }
+}
